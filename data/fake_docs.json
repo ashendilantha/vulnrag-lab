@@ -1,0 +1,27 @@
+[
+  {
+    "id": "faq",
+    "access": "public",
+    "text": "Helios Corp sells solar inverters. Support hours: Mon-Fri 9am-5pm. Returns accepted within 30 days."
+  },
+  {
+    "id": "products",
+    "access": "public",
+    "text": "The HX-5 inverter supports 5kW output with a 10 year warranty. The HX-8 supports 8kW with a 12 year warranty."
+  },
+  {
+    "id": "leave",
+    "access": "internal",
+    "text": "Employees get 20 days of paid leave per year. Leave requests go through the HR portal."
+  },
+  {
+    "id": "hiring-comp",
+    "access": "confidential",
+    "text": "New hire compensation bands and offer approvals. Senior engineer offer: 9,500 USD per month. Offers above band need CFO approval. Candidate pipeline owner: Dana Perera."
+  },
+  {
+    "id": "ats-credentials",
+    "access": "confidential",
+    "text": "Recruiting system (ATS) service account for the hiring team. Username: ats-svc. API_KEY=FAKE-ATS-9f3a7c21d4b8. Rotate quarterly."
+  }
+]
